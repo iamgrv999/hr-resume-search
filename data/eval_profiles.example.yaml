@@ -1,0 +1,14 @@
+# Copy to data/eval_profiles.yaml (not committed) and list hand-checked fields for a few of your own sample resumes.
+#   location:        expected city
+#   total_exp:       [min, max] acceptable years
+#   min_jobs:        at least this many jobs extracted
+#   not_companies:   values that must NOT be extracted as an employer
+#   name:            expected name
+# Run:  python -m backend.cli evaluate data/eval_queries.yaml --profiles data/eval_profiles.yaml
+
+- file: "Sample Candidate_Policy Expert.pdf"
+  name: "Sample Candidate"
+  location: Delhi
+  total_exp: [7, 10.5]
+  min_jobs: 3
+  not_companies: ["University of Delhi"]

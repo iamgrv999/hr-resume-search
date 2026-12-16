@@ -1,0 +1,102 @@
+# Function / role-family taxonomy. Government & development-sector roles first, corporate roles after.
+#   aliases:    what HR may type in a query to mean this function (case-insensitive)
+#   cs_aliases: short aliases matched case-sensitively only (e.g. "IT", "TL")
+#   keywords:   role words / sub-functions that indicate this function in a job title or description
+# Tools and technologies (Java, AutoCAD, SAP, Power BI...) live in skills.yaml, not here.
+
+Public Policy & Governance:
+  aliases: [policy, public policy, governance, policy expert, policy analyst, policy research]
+  keywords: [public policy, policy research, policy analysis, policy analyst, policy expert, policy consultant, policy briefs, policy brief, policy advisory, policy advocacy, governance reforms, good governance, public affairs, public administration, regulatory policy, legislative research, think tank, policy management, position papers, policymaking]
+
+Social Development & Gender:
+  aliases: [social development, social sector, development sector, gender, social welfare, social work]
+  keywords: [social development, social development expert, social sector, development professional, gender, gender specialist, women empowerment, tribal welfare, child protection, child rights, social protection, livelihoods, livelihood, community development, community mobilization, community mobilisation, social inclusion, social work, social worker, rural development, self help group, self help groups, nutrition, welfare schemes, scheme implementation, fieldwork]
+
+Monitoring, Evaluation & Research:
+  aliases: [m&e, monitoring and evaluation, monitoring & evaluation, research, impact evaluation, research consultant]
+  keywords: [monitoring and evaluation, monitoring & evaluation, m&e, impact assessment, impact evaluation, baseline survey, endline survey, research associate, research officer, research consultant, research analyst, qualitative research, quantitative research, field research, survey design, primary research, secondary research, evaluation study, third party monitoring, researcher]
+
+IEC & Communications:
+  aliases: [iec, communications, communication, media, behaviour change communication, bcc, sbcc, information education communication]
+  cs_aliases: [PR]
+  keywords: [iec, information education and communication, information education communication, behaviour change communication, behavior change communication, sbcc, social and behaviour change, communication manager, communications manager, communication specialist, communications specialist, communication expert, strategic communication, strategic communications, media relations, public relations, content writer, content writing, social media, press release, press releases, campaigns, media campaigns, advocacy, knowledge products, newsletters, editorial, journalism, journalist, news correspondent, media production, mass communication, communication intern]
+
+Civil & Infrastructure Engineering:
+  aliases: [civil, civil engineering, infrastructure engineer, infra expert, highway engineer, highway, highways, roads, construction]
+  keywords: [civil engineer, civil engineering, highway engineer, highway engineering, highway, highways, road construction, roads and highways, bridges, bridge engineer, structural engineer, site engineer, assistant engineer, resident engineer, quantity surveyor, boq, billing engineer, embankment, pavement, epc mode, detailed project report, building construction, water supply, sewerage, irrigation, transportation engineering, infrastructure engineer, infrastructure expert, construction supervision, quality control engineer, tpia]
+
+Bid & Tender Management:
+  # The seller's side of a tender: preparing and submitting bids (GeM, CPPP, PSU tenders). The buyer's side
+  # (running a tender, evaluating bids) stays under Procurement & Contracts.
+  aliases: [bid management, bid manager, bidding, tender executive, tender manager, tender management, tendering, gem expert, gem executive, pre-sales, presales, proposal manager, proposal management, proposal writer, bid and tender]
+  keywords: [bid manager, bid management, bid executive, bid coordinator, bid specialist, bid preparation, bid documentation, bid submission, bid lifecycle, bid writing, tender executive, tender manager, senior tender manager, tender management, tender coordinator, tender specialist, tender documentation, tender submission, tender preparation, e-tendering, online tendering, gem portal, gem bidding, gem tender, gem tenders, gem manager, gem expert, government e-marketplace, government emarketplace, cppp, l1 bidding, pre-bid queries, pre-sales, presales, proposal manager, proposal management, proposal writing, proposal writer, proposal development, rfp response, rfp responses, eoi submission, oem authorization, oem compliance, emd, technical bid, commercial bid, financial bid, government sales, institutional sales]
+
+Procurement & Contracts:
+  aliases: [procurement, public procurement, contracts, purchase, procurement expert]
+  keywords: [procurement, public procurement, procurement expert, procurement engineer, procurement officer, e-procurement, tender, tendering, bid evaluation, techno-commercial evaluation, rfp, eoi, contract management, contracts, contract closure, vendor management, purchase, purchasing, sourcing, strategic sourcing, commercial officer, category buyer]
+
+Finance & Accounts:
+  aliases: [finance, accounts, accounting, finance and accounts, f&a, accountant, public finance, finance expert]
+  keywords: [finance, accounts, accounting, accountant, financial planning, fp&a, fpna, financial reporting, controllership, taxation, direct tax, indirect tax, gst, tds, treasury management, accounts payable, accounts receivable, general ledger, budgeting, cost accounting, mis reporting, cfo, financial controller, ind as, ifrs, statutory audit, public finance, fund tracking, fund flow, utilization certificate, utilisation certificate, budget estimates, financial management, accounts officer, finance expert, financial analysis, financial modeling, financial modelling, variance analysis]
+
+Audit, Risk & Compliance:
+  aliases: [audit, risk, compliance, internal audit, risk management]
+  keywords: [internal audit, risk management, compliance, governance risk, sox, internal controls, credit risk, market risk, operational risk, fraud risk, aml, kyc, regulatory compliance, audit senior, audit executive, process audit, due diligence]
+
+Information Technology:
+  aliases: [information technology, software, software development, e-governance, egovernance, developer, it lead, technology]
+  cs_aliases: [IT]
+  keywords: [software engineer, software developer, developer, full stack developer, full stack, backend developer, frontend developer, web developer, mobile developer, app developer, software programmer, computer programmer, devops, cloud engineer, sre, it infrastructure, system administrator, network engineer, system analyst, systems analyst, it analyst, cybersecurity, information security, qa engineer, test engineer, solution architect, technical lead, tech lead, cto, e-governance, egovernance, it manager, application development, web applications, software development life cycle, sdlc]
+
+Business Analysis:
+  aliases: [business analyst, business analysis, functional consultant]
+  keywords: [business analyst, business analysis, requirement gathering, requirements gathering, brd, frd, srs, user stories, functional consultant, functional consulting, uat, user acceptance testing, process mapping, as-is, to-be, gap analysis]
+
+Data & Analytics:
+  aliases: [data, analytics, data science, data analyst, business intelligence, ai, machine learning]
+  keywords: [data analyst, data scientist, data science, data analytics, analytics, business intelligence, machine learning, data engineering, statistics, dashboards, nlp, sentiment analysis, predictive modeling, predictive modelling, data visualization, data visualisation, mis analyst, data analysis]
+
+Project Management & PMU:
+  aliases: [project management, pmu, program management, programme management, team leader, team lead, project manager, programme manager]
+  cs_aliases: [TL]
+  keywords: [project manager, programme manager, program manager, project management, programme management, program management, pmu, project management unit, team leader, team lead, project coordinator, programme coordinator, program coordinator, project monitoring, implementation support, programme implementation, program implementation, program officer, programme officer, young professional, project lead, general manager, head of projects]
+
+Capacity Building & Training:
+  aliases: [capacity building, training, trainer]
+  keywords: [capacity building, training of trainers, tot, training design, curriculum development, workshop facilitation, trainer, master trainer, training coordinator, training programmes, training programs]
+
+Human Resources:
+  aliases: [hr, human resources, human resource, people function, hrm, personnel]
+  keywords: [hr, human resources, human resource, talent acquisition, recruitment, recruiter, recruiting, hrbp, hr business partner, learning and development, learning & development, l&d, compensation and benefits, compensation & benefits, c&b, total rewards, payroll, employee relations, industrial relations, er/ir, organisational development, organizational development, performance management, onboarding, hris, hr operations, hr generalist, people operations, talent management, employee engagement, workforce planning, chro, people partner]
+
+Legal:
+  aliases: [legal, law, lawyer]
+  keywords: [legal, legal counsel, counsel, advocate, litigation, contracts drafting, corporate law, legal advisor, company secretary, secretarial, ipr, intellectual property, lawyer]
+
+Sales & Business Development:
+  aliases: [sales, business development, bd, biz dev, key accounts]
+  keywords: [sales, business development, key account management, key account manager, area sales manager, territory sales, channel sales, distributor management, institutional sales, b2b sales, inside sales, pre-sales, presales, account manager, account executive, revenue growth, sales manager, regional sales manager, national sales manager, trade marketing, client servicing]
+
+Marketing & Brand:
+  aliases: [marketing, brand, brand management, branding, digital marketing]
+  keywords: [marketing, brand management, brand manager, digital marketing, performance marketing, seo, sem, social media marketing, content marketing, market research, consumer insights, product marketing, marketing manager]
+
+Supply Chain & Logistics:
+  aliases: [supply chain, logistics, scm, inventory, warehouse]
+  keywords: [supply chain, demand planning, supply planning, inventory management, warehouse management, logistics, logistics executive, distribution, s&op, materials management]
+
+Operations & Administration:
+  aliases: [operations, ops, admin, administration, facilities]
+  keywords: [operations manager, business operations, process excellence, six sigma, lean, service delivery, store operations, plant operations, operations head, process improvement, administration, office administrator, office administration, facility management, front office, executive assistant]
+
+Manufacturing & Quality:
+  aliases: [manufacturing, production, quality, plant, factory]
+  keywords: [production, manufacturing, plant head, shop floor, quality assurance, quality control, qa/qc, tpm, kaizen, maintenance, ehs, health and safety, iso 9001]
+
+Strategy & Consulting:
+  aliases: [strategy, consulting, corporate strategy, management consulting]
+  keywords: [strategy, corporate strategy, management consultant, strategy consultant, business strategy, m&a, mergers and acquisitions, corporate development, transformation, government advisory, advisory services]
+
+Customer Service:
+  aliases: [customer service, customer support, customer experience, cx]
+  keywords: [customer service, customer support, customer experience, customer success, call center, contact center, helpdesk]

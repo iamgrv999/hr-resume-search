@@ -1,0 +1,47 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+data/resume_search.db*
+data/resumes/*
+!data/resumes/.gitkeep
+data/extracted/*
+!data/extracted/.gitkeep
+data/chroma/*
+!data/chroma/.gitkeep
+
+# Uploaded CVs and runtime copies - never commit (sample CVs in data/samples ARE committed)
+data/incoming*/
+.pytest_cache/
+
+data/masked/
+data/initial-admin-password.txt
+# CV PDFs and LibreOffice's working folder (rebuilt when needed); HR's CV template stays local
+data/cv_pdf/
+data/libreoffice-profile/
+data/templates/*.docx
+
+# --- added for the iamgrv999 repo: never commit secrets, data or build output ---
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+node_modules/
+__pycache__/
+*.py[cod]
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+chroma/
+**/chroma/*
+!**/chroma/.gitkeep
+uploads/
+media/
+logs/
+*.log
+*.pdf
+*.docx
+*.doc

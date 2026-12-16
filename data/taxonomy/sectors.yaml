@@ -1,0 +1,202 @@
+# Sector taxonomy: sector -> sub-sectors -> keywords and companies.
+# Edit freely. All matching is case-insensitive and on whole words/phrases.
+#   aliases:   words HR may type in a query to mean the whole sector
+#   keywords:  industry terms that indicate the sub-sector in a resume or query
+#   companies: employers whose presence on a resume implies the sub-sector
+# Avoid single ambiguous words (e.g. "tata", "reliance", "future") as companies.
+
+Consumer:
+  aliases: [consumer, consumer sector, consumer goods, consumer products, consumer business, consumer industry, consumer markets]
+  subsectors:
+    FMCG / CPG:
+      keywords: [fmcg, cpg, fast moving consumer goods, consumer packaged goods, packaged foods, personal care, home care, beauty and personal care, hpc, toiletries, cosmetics, beverages]
+      companies: [hindustan unilever, hul, unilever, procter & gamble, procter and gamble, p&g, itc limited, itc ltd, itc, nestle, nestlé, dabur, marico, godrej consumer, gcpl, colgate, colgate-palmolive, britannia, emami, parle, parle agro, pepsico, coca-cola, coca cola, hccb, mondelez, cadbury, perfetti, wipro consumer, jyothy labs, bajaj consumer, patanjali, tata consumer, amul, gcmmf, mother dairy, haldiram, reckitt, reckitt benckiser, l'oreal, loreal, johnson & johnson consumer, kimberly-clark, mars, ferrero, heinz, kellogg, gsk consumer, haleon, varun beverages, adani wilmar, cargill, mccain]
+    Retail:
+      keywords: [retail, modern trade, general trade, hypermarket, supermarket, store operations, retail operations, merchandising, visual merchandising, category management, omnichannel, franchise]
+      companies: [reliance retail, dmart, avenue supermarts, future retail, big bazaar, more retail, spencer's, spencers retail, trent, westside, zudio, shoppers stop, lifestyle international, landmark group, v-mart, vishal mega mart, star bazaar, metro cash & carry, walmart, ikea, decathlon, lulu group, croma, vijay sales, reliance digital, tanishq, titan, malabar gold, kalyan jewellers, bata, relaxo]
+    E-commerce / D2C / Quick Commerce:
+      keywords: [e-commerce, ecommerce, online marketplace, d2c, direct to consumer, quick commerce, q-commerce, marketplace]
+      companies: [amazon, flipkart, myntra, nykaa, meesho, bigbasket, blinkit, grofers, zepto, swiggy instamart, jiomart, tata cliq, ajio, snapdeal, firstcry, lenskart, mamaearth, honasa, boat, sugar cosmetics, purplle, pepperfry, urban ladder, licious]
+    Consumer Durables & Electronics:
+      keywords: [consumer durables, consumer electronics, white goods, home appliances, appliances, air conditioners, refrigerators, televisions, smartphones]
+      companies: [samsung, lg electronics, whirlpool, voltas, blue star, godrej appliances, havells, crompton, bajaj electricals, v-guard, orient electric, ifb, panasonic, sony, haier, xiaomi, oppo, vivo, realme, philips, usha international, symphony]
+    Food & Beverage / QSR / Hospitality:
+      keywords: [qsr, quick service restaurant, food service, restaurants, hospitality, hotels, food and beverage, f&b, alcobev, alcoholic beverages, dairy]
+      companies: [jubilant foodworks, domino's, dominos, mcdonald's, mcdonalds, westlife foodworld, kfc, devyani international, burger king, restaurant brands asia, starbucks, tata starbucks, zomato, taj hotels, ihcl, oberoi, itc hotels, marriott, hyatt, hilton, accor, lemon tree, diageo, united spirits, pernod ricard, ab inbev, united breweries, bacardi, barbeque nation]
+    Apparel, Fashion & Lifestyle:
+      keywords: [apparel, fashion, garments, footwear, lifestyle brands, luxury, textiles retail, jewellery]
+      companies: [aditya birla fashion, abfrl, pantaloons, arvind fashions, raymond, page industries, jockey, levi's, levis, h&m, zara, inditex, nike, adidas, puma, woodland, fabindia, biba, w for woman, manyavar, vedant fashions]
+
+Financial Services:
+  aliases: [financial services, bfsi, bfs, banking and financial services, financial sector, fs sector]
+  subsectors:
+    Banking:
+      keywords: [banking, retail banking, corporate banking, consumer banking, branch banking, commercial banking, transaction banking, private banking, wealth management, treasury]
+      companies: [hdfc bank, icici bank, state bank of india, sbi, axis bank, kotak mahindra bank, kotak, yes bank, indusind bank, idfc first, bank of baroda, punjab national bank, pnb, canara bank, union bank, federal bank, rbl bank, bandhan bank, au small finance, citibank, citi, hsbc, standard chartered, deutsche bank, barclays, dbs bank, jp morgan, jpmorgan, bank of america]
+    NBFC & Lending:
+      keywords: [nbfc, lending, microfinance, housing finance, consumer finance, credit cards, collections, underwriting, loan origination]
+      companies: [bajaj finance, bajaj finserv, tata capital, mahindra finance, shriram finance, muthoot, manappuram, l&t finance, aditya birla capital, hdb financial, cholamandalam, lic housing finance, piramal finance, poonawalla fincorp, iifl]
+    Insurance:
+      keywords: [insurance, life insurance, general insurance, health insurance, reinsurance, actuarial, claims, bancassurance]
+      companies: [lic, life insurance corporation, hdfc life, icici prudential, sbi life, max life, bajaj allianz, tata aia, icici lombard, new india assurance, star health, care health, digit insurance, acko, policybazaar, aviva, allianz, axa, prudential, metlife]
+    Capital Markets & Asset Management:
+      keywords: [capital markets, investment banking, equity research, asset management, mutual funds, broking, stock broking, private equity, venture capital, portfolio management, securities]
+      companies: [motilal oswal, zerodha, angel one, icici securities, hdfc securities, kotak securities, sbi mutual fund, hdfc amc, nippon india, goldman sachs, morgan stanley, nomura, blackrock, jm financial, edelweiss, nuvama, nse, bse, cdsl, nsdl, crisil, icra, care ratings]
+    Fintech & Payments:
+      keywords: [fintech, payments, digital payments, upi, payment gateway, neobank, digital lending, wallets]
+      companies: [paytm, phonepe, razorpay, google pay, mobikwik, cred, pine labs, billdesk, juspay, groww, upstox, bharatpe, cashfree, visa, mastercard, american express, amex, npci]
+
+Healthcare & Life Sciences:
+  aliases: [healthcare, health care, life sciences, healthcare sector, pharma sector, health sector]
+  subsectors:
+    Pharmaceuticals:
+      keywords: [pharma, pharmaceutical, pharmaceuticals, formulations, api manufacturing, generics, regulatory affairs, medical representative, clinical research, pharmacovigilance]
+      companies: [sun pharma, cipla, dr. reddy's, dr reddys, lupin, aurobindo, zydus, cadila, glenmark, torrent pharma, alkem, mankind pharma, abbott, pfizer, novartis, sanofi, gsk pharma, glaxosmithkline, astrazeneca, biocon, intas, ipca, alembic, wockhardt, divi's, divis laboratories]
+    Hospitals & Healthcare Services:
+      keywords: [hospital, hospitals, healthcare services, diagnostics, clinics, patient care, healthtech]
+      companies: [apollo hospitals, fortis, max healthcare, manipal hospitals, narayana health, medanta, aster dm, kims, metropolis, dr lal pathlabs, thyrocare, practo, pharmeasy, 1mg, netmeds, medplus]
+    Medical Devices:
+      keywords: [medical devices, medtech, medical equipment, diagnostics equipment]
+      companies: [siemens healthineers, ge healthcare, philips healthcare, medtronic, boston scientific, becton dickinson, stryker, trivitron]
+
+Technology:
+  aliases: [technology, tech, it sector, it industry, information technology sector, technology sector, software industry]
+  subsectors:
+    IT Services & Consulting:
+      keywords: [it services, software services, it consulting, system integration, outsourcing, offshore delivery, application development]
+      companies: [tcs, tata consultancy services, infosys, wipro, hcl technologies, hcltech, tech mahindra, ltimindtree, l&t infotech, mindtree, mphasis, persistent systems, coforge, cognizant, accenture, capgemini, ibm, dxc, hexaware, birlasoft, zensar, cyient, sonata software, ntt data, fujitsu]
+    Software Products & Internet:
+      keywords: [saas, software product, product company, internet company, platform, cloud]
+      companies: [microsoft, google, alphabet, meta, facebook, apple, freshworks, zoho, atlassian, intuit, servicenow, vmware, uber, ola, makemytrip, oyo, inmobi, byju's]
+    ITES / BPM / GCC:
+      keywords: [ites, bpo, bpm, kpo, business process management, shared services, global capability center, gcc, captive center, contact center, call center]
+      companies: [genpact, wns, exl, firstsource, concentrix, teleperformance, startek, hgs, hinduja global, sutherland, conduent, alldigi, ienergizer]
+    Semiconductors & Hardware:
+      keywords: [semiconductor, vlsi, chip design, embedded systems, hardware design]
+      companies: [intel, qualcomm, nvidia, amd, texas instruments, micron, broadcom, nxp, cisco, dell, hp, lenovo]
+
+Industrial & Manufacturing:
+  aliases: [industrial, manufacturing, industrials, manufacturing sector, engineering sector]
+  subsectors:
+    Engineering & Capital Goods:
+      keywords: [capital goods, heavy engineering, industrial machinery, epc, engineering procurement construction, process plants]
+      companies: [larsen & toubro, l&t, siemens, abb, bhel, thermax, cummins, kirloskar, schneider electric, honeywell, bharat forge, sandvik, alfa laval, ge, general electric]
+    Metals, Mining & Materials:
+      keywords: [steel, metals, mining, aluminium, aluminum, cement, building materials]
+      companies: [tata steel, jsw steel, jindal steel, sail, hindalco, vedanta, nalco, coal india, nmdc, ultratech, ambuja cements, acc limited, shree cement, dalmia bharat, asian paints, berger paints, pidilite]
+    Chemicals:
+      keywords: [chemicals, specialty chemicals, agrochemicals, fertilizers, petrochemicals, polymers]
+      companies: [upl, srf, aarti industries, deepak nitrite, tata chemicals, basf, dow, bayer, coromandel, gujarat fluorochemicals, atul ltd]
+
+Automotive:
+  aliases: [automotive, auto sector, automobile, automobiles, auto industry]
+  subsectors:
+    OEMs:
+      keywords: [automobile manufacturer, passenger vehicles, commercial vehicles, two wheelers, ev, electric vehicles, dealership, auto dealer]
+      companies: [maruti suzuki, maruti, tata motors, mahindra & mahindra, mahindra and mahindra, hyundai, kia, toyota, honda cars, honda motorcycle, hero motocorp, bajaj auto, tvs motor, royal enfield, eicher motors, ashok leyland, mg motor, skoda, volkswagen, mercedes-benz, bmw, ola electric, ather energy]
+    Auto Components:
+      keywords: [auto components, auto ancillary, tier 1 supplier, automotive parts]
+      companies: [bosch, motherson, samvardhana motherson, minda, uno minda, sona comstar, endurance technologies, exide, amara raja, mrf, apollo tyres, ceat, jk tyre, lucas tvs, valeo, continental, denso]
+
+Energy & Utilities:
+  aliases: [energy, utilities, power sector, oil and gas, energy sector, oil & gas]
+  subsectors:
+    Oil & Gas:
+      keywords: [oil and gas, oil & gas, upstream, downstream, refinery, refining, petroleum, natural gas, city gas distribution]
+      companies: [reliance industries, ongc, indian oil, iocl, bpcl, hpcl, gail, oil india, cairn, shell, bp, exxonmobil, adani total gas, igl, mgl]
+    Power & Renewables:
+      keywords: [power generation, transmission, distribution, discom, renewable energy, solar, wind energy, utilities]
+      companies: [ntpc, power grid, tata power, adani power, adani green, jsw energy, nhpc, torrent power, cesc, renew power, greenko, suzlon, azure power]
+
+Infrastructure & Real Estate:
+  aliases: [infrastructure, infra, real estate, construction, realty]
+  subsectors:
+    Construction & Infrastructure:
+      keywords: [construction, infrastructure projects, ports, airports, metro rail, civil construction, transport infrastructure]
+      companies: [gmr, gvk, adani ports, irb infrastructure, afcons, shapoorji pallonji, nagarjuna construction, ncc, dilip buildcon, kec international, kalpataru]
+    Real Estate:
+      keywords: [real estate, realty, property development, facility management, commercial real estate]
+      companies: [dlf, godrej properties, oberoi realty, prestige, sobha, brigade, lodha, macrotech, mahindra lifespaces, embassy group, jll, cbre, cushman & wakefield, knight frank, anarock]
+
+Telecom & Media:
+  aliases: [telecom, telecommunications, media, tmt, media and entertainment]
+  subsectors:
+    Telecom:
+      keywords: [telecom, telecommunications, mobile network, broadband, 5g, telecom operator]
+      companies: [bharti airtel, airtel, reliance jio, jio, vodafone idea, vodafone, bsnl, indus towers, ericsson, nokia, tata communications]
+    Media & Entertainment:
+      keywords: [media, broadcasting, entertainment, ott, publishing, advertising, digital media, film production]
+      companies: [zee, star india, disney star, sony pictures networks, viacom18, times of india, bennett coleman, hindustan times, ndtv, network18, netflix, hotstar, pvr inox, ogilvy, dentsu, wpp, groupm, publicis]
+
+Government & Public Sector:
+  aliases: [government, public sector, psu, government sector, gps, public services, government projects, govt]
+  subsectors:
+    Roads & Highways:
+      keywords: [highway, highways, national highway, expressway, road construction, road sector, road projects, bharatmala, bharat mala, road safety, economic corridor, greenfield highway]
+      companies: [nhai, national highways authority of india, morth, ministry of road transport and highways, nhidcl, public works department, pwd, state road development corporation, road development corporation]
+    Urban Development & Housing:
+      keywords: [urban development, smart city, smart cities, municipal, urban local body, urban local bodies, ulb, amrut, pmay, housing for all, urban policy, urban planning]
+      companies: [mohua, ministry of housing and urban affairs, municipal corporation, development authority, delhi development authority, smart city limited]
+    Rural Development & Livelihoods:
+      keywords: [rural development, livelihoods, rural livelihood, nrlm, day-nrlm, mgnrega, panchayati raj, gram panchayat, self help group, shg, village development]
+      companies: [ministry of rural development, mord, state rural livelihood mission, nabcons, nabard, ministry of panchayati raj]
+    Health & Nutrition:
+      keywords: [public health, nutrition, national health mission, nhm, poshan, anganwadi, ayushman bharat, family planning, immunisation, immunization, maternal health]
+      companies: [ministry of health and family welfare, mohfw, nhsrc, national health systems resource centre, hindustan latex family planning promotion trust, hlfppt, international clinical epidemiology network, inclen]
+    Education & Skilling:
+      keywords: [samagra shiksha, school education, skill development, skilling, pmkvy, vocational training, higher education policy]
+      companies: [ministry of education, nsdc, national skill development corporation, ncert, msde, ministry of skill development]
+    Social Welfare, Tribal, Women & Child:
+      keywords: [social welfare, social justice, tribal welfare, tribal affairs, scheduled tribes, pvtg, women and child development, women empowerment, mission shakti, pmmvy, child protection, child rights, disability, divyang, gender]
+      companies: [ministry of tribal affairs, ministry of women and child development, mwcd, ministry of social justice and empowerment, ministry of social justice, department of social justice, ministry of social and empowerment, national commission for women]
+    Agriculture & Food Processing:
+      keywords: [agriculture, food processing, farmer producer organisation, farmer producer organization, fpo, horticulture, dairying, animal husbandry, fisheries, pmfme, agri value chain]
+      companies: [ministry of agriculture, ministry of food processing industries, mofpi, department of animal husbandry and dairying, nafed, icar]
+    Water & Sanitation:
+      keywords: [water supply, jal jeevan mission, sanitation, swachh bharat mission, wash, drinking water, water resources]
+      companies: [ministry of jal shakti, department of drinking water and sanitation, jal shakti]
+    Digital Governance & e-Gov:
+      keywords: [e-governance, egovernance, digital governance, digital india, aadhaar, dbt, direct benefit transfer, digital public infrastructure, government portal, e-office, citizen services, good governance, administrative reforms]
+      companies: [uidai, unique identification authority of india, nic, national informatics centre, cdac, centre for development of advanced computing, nisg, national institute of smart government, meity, ministry of electronics and information technology, csc e-governance, national e-governance division, negd, national centre for good governance, ncgg, department of administrative reforms]
+    Financial Inclusion & Public Finance:
+      keywords: [financial inclusion, jan dhan, business correspondent, banking correspondent, pfms, public financial management, welfare payments, beneficiary payments]
+      companies: [fino, fino payments bank, fino payment bank, srei sahaj, ministry of finance, department of expenditure, cag, comptroller and auditor general]
+    Industry Bodies & Quality:
+      keywords: [industry association, chamber of commerce, quality promotion, accreditation]
+      companies: [ficci, federation of indian chambers of commerce, cii, confederation of indian industry, assocham, nasscom, quality council of india, qci, bureau of indian standards, bis]
+    Multilateral & Development Agencies:
+      keywords: [multilateral, donor funded, development partner, international development, bilateral agency]
+      companies: [world bank, asian development bank, adb, unicef, undp, unfpa, unops, ilo, world health organization, giz, usaid, fcdo, dfid, jica, gates foundation, bill & melinda gates foundation, tata trusts]
+    Development Sector / NGOs:
+      keywords: [ngo, non-profit, nonprofit, development sector, social sector, csr, civil society]
+      companies: [pratham, akshaya patra, care india, save the children, smile foundation, oxfam, plan india, child rights and you, naz foundation]
+    Government & PSUs:
+      keywords: [government of india, goi, ministry, psu, psus, public sector undertaking, government department, state government, central government, niti aayog, government tenders, government tender, psu tenders, government e-marketplace, government emarketplace, gem portal, cppp, nicsi]
+      companies: [government of india, niti aayog, drdo, isro, indian railways, rites, rites limited, bharat electronics, hal, sidbi, rbi, reserve bank of india, sebi, election commission of india, sports authority of india, directorate of film festivals, ministry of information & broadcasting, ministry of information and broadcasting, numaligarh refinery]
+
+Professional Services:
+  aliases: [professional services, consulting, consulting sector, advisory]
+  subsectors:
+    Consulting & Advisory:
+      keywords: [management consulting, strategy consulting, advisory, big 4, big four, audit firm, tax advisory, risk advisory, transaction advisory]
+      companies: [deloitte, pwc, pricewaterhousecoopers, ey, ernst & young, kpmg, grant thornton, bdo, mckinsey, bcg, boston consulting group, bain, a.t. kearney, kearney, alvarez & marsal, protiviti, aon, mercer, willis towers watson, wtw, korn ferry]
+    Staffing & HR Services:
+      keywords: [staffing, recruitment agency, executive search, manpower services, rpo, recruitment process outsourcing]
+      companies: [teamlease, quess corp, randstad, adecco, manpowergroup, abc consultants, michael page, kelly services, ciel hr, naukri, info edge]
+
+Education:
+  aliases: [education, edtech, education sector]
+  subsectors:
+    Education & EdTech:
+      keywords: [edtech, e-learning, test preparation, coaching institute, teaching faculty]
+      companies: [byju's, byjus, unacademy, upgrad, vedantu, physicswallah, great learning, simplilearn, eruditus, aakash, allen career, amity, manipal academy, nmims]
+
+Logistics & Transportation:
+  aliases: [logistics, transportation, supply chain sector, aviation, shipping]
+  subsectors:
+    Logistics:
+      keywords: [logistics, 3pl, freight forwarding, warehousing, courier, express delivery, last mile delivery, cold chain]
+      companies: [delhivery, blue dart, dhl, fedex, ecom express, xpressbees, shadowfax, gati, tci, transport corporation of india, allcargo, mahindra logistics, dtdc, maersk]
+    Aviation:
+      keywords: [aviation, airline, airlines, airport operations, aerospace]
+      companies: [indigo, interglobe aviation, air india, vistara, spicejet, akasa air, boeing, airbus]

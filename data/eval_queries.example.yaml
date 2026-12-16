@@ -1,0 +1,13 @@
+# Copy to data/eval_queries.yaml and replace with real queries against your sample resumes.
+# "expected" = original file names of the resumes a good search must return (top 5 counts as a hit).
+# Run:  python -m backend.cli evaluate data/eval_queries.yaml
+# Use it to compare Ollama models (OLLAMA_MODEL in .env) and to tune taxonomy / scoring weights.
+
+- query: "HR candidates with consumer sector experience"
+  expected: [priya_hr_fmcg.docx]
+
+- query: "talent acquisition from banking, MBA HR, NCR"
+  expected: [rahul_ta_banking.docx]
+
+- query: "sales leader in consumer durables with team handling, Pune"
+  expected: [anita_sales_scanned.pdf]

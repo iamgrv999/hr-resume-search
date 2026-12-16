@@ -1,0 +1,15 @@
+# PMC look: white page, PMC orange as the only accent, Calibri (Carlito on machines without it).
+[theme]
+base = "light"
+primaryColor = "#DE5C13"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#FDF0E6"
+textColor = "#262626"
+linkColor = "#C24E0A"
+borderColor = "#F4B183"
+font = "Calibri, Carlito, Arial, sans-serif"
+baseRadius = "8px"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false

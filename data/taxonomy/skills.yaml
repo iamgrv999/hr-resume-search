@@ -1,0 +1,78 @@
+# Skills / tools vocabulary. canonical name -> aliases (all matched case-insensitively on whole words).
+# A skill named in a search becomes a "Must include" term by default; a resume matches if it contains
+# the skill or any alias. Keep aliases specific: "javascript" must never be an alias of Java.
+
+# --- programming & software
+Java: [java, core java, j2ee, java ee, spring boot, spring framework, hibernate, jsp, servlets]
+JavaScript: [javascript, es6, typescript]
+Python: [python, pandas, numpy, django, flask, fastapi]
+PHP: [php, laravel, codeigniter]
+.NET: [.net, asp.net, dotnet, .net core, vb.net]
+C#: [c#]
+C++: [c++]
+Node.js: [node.js, nodejs, express.js]
+React: [react, react.js, reactjs]
+Angular: [angular, angularjs]
+SQL: [sql, mysql, postgresql, postgres, sql server, ms sql, oracle database, pl/sql, t-sql]
+MongoDB: [mongodb, mongo db]
+HTML/CSS: [html, html5, css, css3, bootstrap]
+REST APIs: [rest api, rest apis, restful, web services]
+Android: [android, kotlin]
+DevOps: [docker, kubernetes, jenkins, ci/cd]
+Cloud (AWS/Azure/GCP): [aws, amazon web services, azure, gcp, google cloud]
+RPG/AS400: [rpg, as400, as/400, ibm i]
+
+# --- data & analytics
+Power BI: [power bi, powerbi, microsoft powerbi]
+Tableau: [tableau]
+Advanced Excel: [advanced excel, ms excel, microsoft excel, excel, pivot tables, vlookup]
+Machine Learning: [machine learning, ml models, scikit-learn, tensorflow, pytorch, deep learning]
+NLP: [nlp, natural language processing, sentiment analysis, text analytics]
+SPSS: [spss]
+STATA: [stata]
+R: [r programming, r studio, rstudio]
+GIS: [gis, arcgis, qgis, remote sensing]
+Survey tools (ODK/KoBo/CTO): [odk, kobo, kobotoolbox, surveycto, cspro]
+
+# --- business analysis & project tools
+JIRA: [jira, confluence]
+Figma: [figma]
+MS Project: [ms project, microsoft project]
+Primavera: [primavera, primavera p6, p6]
+Agile/Scrum: [agile, scrum, sprint planning]
+
+# --- engineering
+AutoCAD: [autocad, auto-cad, auto cad]
+STAAD Pro: [staad, staad pro, staad.pro]
+Revit: [revit]
+Civil 3D: [civil 3d]
+MX Road: [mx road, mxroad]
+
+# --- finance, accounts & procurement systems
+Tally: [tally, tally erp, tally prime]
+SAP MM: [sap mm]
+SAP FICO: [sap fico, sap fi, sap co]
+SAP: [sap, sap erp, sap hana, s/4hana]
+Oracle ERP: [oracle financials, oracle erp, oracle fusion]
+PFMS: [pfms, public financial management system]
+GeM Portal: [gem portal, government e-marketplace, gem]
+CPP Portal: [cpp portal, cppp, central public procurement portal, e-procurement portal]
+GST/TDS compliance: [gst, tds, gst returns, income tax returns]
+Ind AS/IFRS: [ind as, ifrs, us gaap]
+Financial Modeling: [financial modeling, financial modelling, financial projections]
+
+# --- HR systems
+SuccessFactors: [successfactors, sap successfactors]
+Workday: [workday hcm, workday]
+Darwinbox: [darwinbox]
+
+# --- communications & media
+Adobe Creative Suite: [photoshop, illustrator, indesign, premiere pro, after effects, adobe creative suite, coreldraw]
+Canva: [canva]
+Video editing: [video editing, final cut pro]
+Content writing: [content writing, copywriting, copy writing]
+Social media management: [social media management, social media campaigns, hootsuite]
+
+# --- languages
+Hindi: [hindi]
+English: [english]

@@ -1,0 +1,139 @@
+# Degree normalisation. Each entry maps resume spellings to one canonical degree.
+#   level:      graduation | post_graduation | doctorate | professional
+#   patterns:   case-insensitive regular expressions
+#   cs_patterns: case-sensitive regular expressions (for short forms like BE, BA, CA)
+# Order matters inside a level: the first match wins.
+
+- name: MBA/PGDM
+  level: post_graduation
+  aliases: [mba, pgdm, pgdbm, pgp]
+  patterns: ['\bmba\b', '\bpgdm\b', '\bpgdbm\b', '\bpgp\b', 'master(?:s|''s)? (?:of|in) business administration', 'post[\s-]*graduate diploma in (?:business )?management']
+- name: M.Tech/M.E.
+  level: post_graduation
+  aliases: [mtech, m.tech, me]
+  patterns: ['\bm\.?\s?tech\b', 'master(?:s|''s)? of (?:technology|engineering)']
+  cs_patterns: ['\bM\.\s?E\b\.?']
+- name: MCA
+  level: post_graduation
+  aliases: [mca]
+  patterns: ['\bmca\b', 'master(?:s|''s)? of computer applications?']
+- name: M.Com
+  level: post_graduation
+  aliases: [mcom, m.com]
+  patterns: ['\bm\.?\s?com\b', 'master(?:s|''s)? of commerce']
+- name: M.Sc
+  level: post_graduation
+  aliases: [msc, m.sc]
+  patterns: ['\bm\.?\s?sc\b', 'master(?:s|''s)? of science']
+  cs_patterns: ['\bM\.?S\.?\b(?= in| \()']
+- name: MSW
+  level: post_graduation
+  aliases: [msw]
+  patterns: ['\bmsw\b', 'master(?:s|''s)? (?:of|in) social work']
+- name: MHRM/MPM
+  level: post_graduation
+  aliases: [mhrm, mpm, ma hrm]
+  patterns: ['\bmhrm\b', '\bmhrd\b', '\bmpm\b', 'master(?:s|''s)? (?:of|in) (?:human resource|personnel management|labou?r)']
+- name: M.Pharm
+  level: post_graduation
+  aliases: [mpharm, m.pharm]
+  patterns: ['\bm\.?\s?pharm']
+- name: LL.M
+  level: post_graduation
+  aliases: [llm]
+  patterns: ['master(?:s|''s)? of laws']
+  cs_patterns: ['\bLL\.?\s?M\b\.?']
+- name: MA
+  level: post_graduation
+  aliases: [ma, m.a]
+  patterns: ['master(?:s|''s)? of arts']
+  cs_patterns: ['\bM\.\s?A\b\.?', '\bMA\b(?= in| \(|,| -)']
+- name: PG Diploma
+  level: post_graduation
+  aliases: [pg diploma, pgd]
+  patterns: ['post[\s-]*graduate diploma', '\bpgd\b', '\bpg diploma\b']
+- name: PhD
+  level: doctorate
+  aliases: [phd, doctorate]
+  patterns: ['\bph\.?\s?d\b', 'doctor of philosophy', '\bdoctorate\b']
+
+- name: B.Tech/B.E.
+  level: graduation
+  aliases: [btech, b.tech, be, b.e, engineering graduate]
+  patterns: ['\bb\.?\s?tech\b', 'bachelor(?:s|''s)? of (?:technology|engineering)']
+  cs_patterns: ['\bB\.\s?E\b\.?', '\bBE\b']
+- name: B.Com
+  level: graduation
+  aliases: [bcom, b.com]
+  patterns: ['\bb\.?\s?com\b', 'bachelor(?:s|''s)? of commerce']
+- name: BBA/BBM/BMS
+  level: graduation
+  aliases: [bba, bbm, bms]
+  patterns: ['\bbba\b', '\bbbm\b', '\bbms\b', 'bachelor(?:s|''s)? of (?:business administration|management studies|business management)']
+- name: BCA
+  level: graduation
+  aliases: [bca]
+  patterns: ['\bbca\b', 'bachelor(?:s|''s)? of computer applications?']
+- name: B.Sc
+  level: graduation
+  aliases: [bsc, b.sc]
+  patterns: ['\bb\.?\s?sc\b', 'bachelor(?:s|''s)? of science']
+- name: B.Pharm
+  level: graduation
+  aliases: [bpharm, b.pharm]
+  patterns: ['\bb\.?\s?pharm']
+- name: MBBS
+  level: graduation
+  aliases: [mbbs]
+  patterns: ['\bmbbs\b']
+- name: LL.B
+  level: graduation
+  aliases: [llb]
+  patterns: ['\bll\.?\s?b\b', 'bachelor(?:s|''s)? of laws?']
+- name: B.Arch
+  level: graduation
+  aliases: [barch]
+  patterns: ['\bb\.?\s?arch\b']
+- name: B.Des
+  level: graduation
+  aliases: [bdes]
+  patterns: ['\bb\.?\s?des\b']
+- name: BA
+  level: graduation
+  aliases: [ba, b.a]
+  patterns: ['bachelor(?:s|''s)? of arts']
+  cs_patterns: ['\bB\.\s?A\b\.?', '\bBA\b']
+- name: Bachelor's (other)
+  level: graduation
+  aliases: [graduate, graduation, bachelors]
+  patterns: ['\bbachelor']
+
+- name: CA
+  level: professional
+  aliases: [ca, chartered accountant]
+  patterns: ['chartered accountan']
+  cs_patterns: ['\bCA\b(?! ?\d)(?![\s-]*(?:Inter|INTER|Foundation|CPT))', '\bACA\b', '\bFCA\b']
+- name: CS
+  level: professional
+  aliases: [cs, company secretary]
+  patterns: ['company secretary', '\bacs\b', '\bfcs\b']
+- name: CMA/ICWA
+  level: professional
+  aliases: [cma, icwa, cost accountant]
+  patterns: ['\bicwa\b', '\bicwai\b', '\bcma\b', 'cost (?:and management )?accountan']
+- name: CFA
+  level: professional
+  aliases: [cfa]
+  patterns: ['\bcfa\b']
+- name: ACCA
+  level: professional
+  aliases: [acca]
+  patterns: ['\bacca\b']
+- name: CPA
+  level: professional
+  aliases: [cpa]
+  patterns: ['\bcpa\b']
+- name: FRM
+  level: professional
+  aliases: [frm]
+  patterns: ['\bfrm\b']

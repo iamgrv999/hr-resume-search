@@ -1,0 +1,72 @@
+name: resume-search
+
+# Resume search for HR testing. Everyone signs in; still keep it on the office network / VPN if possible.
+# Settings come from .env next to this file (see DEVOPS.md).
+#   docker compose up -d --build          (AI = Google Gemini: set GEMINI_API_KEY in .env)
+# Only to run the local model instead / as fallback (needs ~4 GB more RAM):
+#   docker compose --profile ollama up -d --build
+#   docker compose exec ollama ollama pull qwen2.5:3b-instruct   (once, ~2 GB)
+# HR screen: http://<server>:8501   CV links open from: http://<server>:8001
+services:
+  api:
+    build: .
+    image: resume-search:latest
+    restart: unless-stopped
+    environment:
+      DATA_DIR: /data
+      LLM_PROVIDER: ${LLM_PROVIDER:-gemini}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
+      LLM_MASK_PERSONAL: ${LLM_MASK_PERSONAL:-1}
+      LLM_FALLBACK: ${LLM_FALLBACK:-}
+      OLLAMA_HOST: http://ollama:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:3b-instruct}
+      OLLAMA_TIMEOUT: ${OLLAMA_TIMEOUT:-900}
+      QUERY_LLM_TIMEOUT: ${QUERY_LLM_TIMEOUT:-120}
+      START_WORKER: "1"
+      # Default users, created on start; a password set here is applied on every start (see DEVOPS.md)
+      DEFAULT_USERS: ${DEFAULT_USERS:-gourav:admin,admin:admin}
+      GOURAV_PASSWORD: ${GOURAV_PASSWORD:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      ADMIN_USERNAME: ${ADMIN_USERNAME:-}
+      AUTH_SECRET: ${AUTH_SECRET:-}
+      SESSION_HOURS: ${SESSION_HOURS:-12}
+    volumes:
+      - resume-data:/data
+    ports:
+      - "8001:8001"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8001/health', timeout=4)"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+
+  ui:
+    image: resume-search:latest
+    restart: unless-stopped
+    command: ["python", "-m", "streamlit", "run", "frontend/app.py",
+              "--server.port", "8501", "--server.address", "0.0.0.0", "--server.headless", "true"]
+    environment:
+      # The screen talks to the API inside Docker; the browser opens CV files from the public address.
+      BACKEND_BASE_URL: http://api:8001
+      BACKEND_PUBLIC_URL: ${BACKEND_PUBLIC_URL:-http://localhost:8001}
+      IDLE_MINUTES: ${IDLE_MINUTES:-30}
+    ports:
+      - "8501:8501"
+    depends_on:
+      api:
+        condition: service_healthy
+
+  # Optional local AI (LLM_PROVIDER=ollama or LLM_FALLBACK=ollama). Started only with --profile ollama.
+  # Needs ~4 GB RAM for qwen2.5:3b.
+  ollama:
+    image: ollama/ollama:0.12.6
+    profiles: ["ollama"]
+    restart: unless-stopped
+    volumes:
+      - ollama-models:/root/.ollama
+
+volumes:
+  resume-data:
+  ollama-models:
